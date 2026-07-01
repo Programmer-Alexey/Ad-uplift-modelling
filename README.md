@@ -1,5 +1,6 @@
-# Ad-uplift-modelling
-Аплифт-моделирование для нахождения когорты пользователей с наибольшим приростом конверсии от рекламы.
+# Uplift-моделирование
+
+Проект по uplift-моделированию на датасете Criteo Uplift Prediction Dataset.
 
 ## Датасет
 - Оригинальная страница датасета: https://www.kaggle.com/datasets/arashnic/uplift-modeling
